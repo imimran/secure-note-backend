@@ -4,11 +4,11 @@
   "description": "Secure Note-Taking API with Mongoose, TS, and Repository Pattern",
   "main": "dist/server.ts",
   "type": "module",
-  "scripts": {
-    "dev": "tsx watch src/server.ts",
-    "build": "tsup src/server.ts --format esm --clean",
-    "start": "node dist/server.mjs"
-  },
+"scripts": {
+  "dev": "tsx watch src/server.ts",
+  "build": "tsup src/server.ts --format esm --clean",
+  "start": "node dist/server.js"
+},
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
