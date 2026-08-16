@@ -1,0 +1,33 @@
+# Dependencies
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# Build and Transpilation Outputs
+dist
+build
+*.tsbuildinfo
+
+# Environment Files and Credentials
+.env
+.env.*
+!.env.example
+
+# Version Control and IDE
+.git
+.gitignore
+.github
+.vscode
+.idea
+
+# Documentation and Local Logs
+README.md
+logs
+*.log
+
+# Operating System Files
+.DS_Store
+Thumbs.db

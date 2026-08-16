@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler", // Modern TS 5.0+ feature
+    "allowImportingTsExtensions": true, // Optional: lets you write .ts or omit extensions
+    "noEmit": true // Bundler handles the emission instead of tsc
+  }
+}
